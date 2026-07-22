@@ -1,0 +1,224 @@
+@import "tailwindcss";
+
+/*
+  =========================================================
+  NAN ECOSYSTEM — DESIGN SYSTEM
+  =========================================================
+*/
+
+:root {
+  /* Nan Ecosystem */
+  --nan-midnight: #07111f;
+  --nan-navy: #0f172a;
+  --nan-slate: #1e293b;
+
+  /* Main accent */
+  --nan-cyan: #00c2ff;
+  --nan-cyan-light: #67ddff;
+  --nan-cyan-dark: #0096c7;
+
+  /* Product accents */
+  --nancare-primary: #00b8d9;
+  --nancare-secondary: #22d3ee;
+
+  --nanscan-primary: #8b5cf6;
+  --nanscan-secondary: #a78bfa;
+
+  --nan-ai-primary: #10b981;
+  --nan-ai-secondary: #34d399;
+
+  /* Neutral colors */
+  --nan-background: #f8fafc;
+  --nan-surface: #ffffff;
+  --nan-surface-soft: #f1f5f9;
+
+  --nan-text: #0f172a;
+  --nan-text-secondary: #475569;
+  --nan-text-muted: #64748b;
+
+  --nan-border: #e2e8f0;
+  --nan-border-dark: #243247;
+
+  /* Shadows */
+  --nan-shadow-sm:
+    0 1px 2px rgba(15, 23, 42, 0.04),
+    0 1px 3px rgba(15, 23, 42, 0.06);
+
+  --nan-shadow-md:
+    0 12px 30px rgba(15, 23, 42, 0.08),
+    0 4px 10px rgba(15, 23, 42, 0.04);
+
+  --nan-shadow-cyan:
+    0 18px 60px rgba(0, 194, 255, 0.2);
+}
+
+/*
+  Βασική συμπεριφορά
+*/
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--nan-background);
+  color: var(--nan-text);
+   font-family: var(--font-inter), sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: rgba(0, 194, 255, 0.22);
+  color: var(--nan-midnight);
+}
+
+/*
+  Επαναχρησιμοποιούμενα στοιχεία του design system
+*/
+
+.nan-container {
+  width: 100%;
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: 24px;
+}
+
+.nan-eyebrow {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
+
+.nan-gradient-text {
+  background: linear-gradient(
+    100deg,
+    var(--nan-cyan-dark) 0%,
+    var(--nan-cyan) 45%,
+    var(--nan-cyan-light) 100%
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.nan-button-primary {
+  display: inline-flex;
+  min-height: 52px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-radius: 999px;
+  padding: 0 28px;
+  background: linear-gradient(
+    135deg,
+    var(--nan-cyan-dark),
+    var(--nan-cyan)
+  );
+  color: var(--nan-midnight);
+  font-size: 0.95rem;
+  font-weight: 750;
+  box-shadow: 0 10px 30px rgba(0, 194, 255, 0.22);
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease,
+    filter 180ms ease;
+}
+
+.nan-button-primary:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.05);
+  box-shadow: 0 16px 40px rgba(0, 194, 255, 0.32);
+}
+
+.nan-button-secondary {
+  display: inline-flex;
+  min-height: 52px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--nan-border);
+  border-radius: 999px;
+  padding: 0 28px;
+  background: rgba(255, 255, 255, 0.7);
+  color: var(--nan-text);
+  font-size: 0.95rem;
+  font-weight: 700;
+  backdrop-filter: blur(14px);
+  transition:
+    transform 180ms ease,
+    background-color 180ms ease,
+    border-color 180ms ease;
+}
+
+.nan-button-secondary:hover {
+  transform: translateY(-2px);
+  border-color: rgba(0, 194, 255, 0.5);
+  background: #ffffff;
+}
+
+.nan-card {
+  border: 1px solid var(--nan-border);
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.86);
+  box-shadow: var(--nan-shadow-sm);
+  backdrop-filter: blur(20px);
+}
+
+.nan-grid-background {
+  background-image:
+    linear-gradient(
+      rgba(15, 23, 42, 0.035) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(15, 23, 42, 0.035) 1px,
+      transparent 1px
+    );
+  background-size: 42px 42px;
+}
+
+/*
+  Accessibility
+*/
+
+:focus-visible {
+  outline: 3px solid rgba(0, 194, 255, 0.55);
+  outline-offset: 4px;
+}
+
+@media (max-width: 640px) {
+  .nan-container {
+    padding-inline: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
