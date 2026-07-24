@@ -328,10 +328,10 @@ export default function NanCarePage() {
             </p>
 
             <a
-              href="mailto:contact@nanecosystem.gr?subject=Ενδιαφέρον%20για%20NanCare"
+              href="mailto:info@nanecosystem.gr?subject=Ενδιαφέρον%20για%20NanCare"
               className="nan-button-primary mt-10"
             >
-              contact@nanecosystem.gr
+              info@nanecosystem.gr
             </a>
           </div>
         </div>

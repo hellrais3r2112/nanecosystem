@@ -291,10 +291,10 @@ aria-hidden="true"
 </p>
 
 <a
-href="mailto:contact@nanecosystem.gr"
+href="mailto:info@nanecosystem.gr"
 className="nan-button-primary mt-10"
 >
-contact@nanecosystem.gr
+info@nanecosystem.gr
 </a>
 </div>
 </div>
